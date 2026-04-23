@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "title": "Full Stack Web Development",
+        "category": "Web Development",
+        "description": "Master HTML, CSS, JavaScript, React, Node.js, and MongoDB. Build 12+ real-world projects and deploy them to production.",
+        "price": 12999,
+        "duration": "6 Months",
+        "level": "Beginner to Advanced"
+    },
+    {
+        "id": 2,
+        "title": "React & Next.js Mastery",
+        "category": "Web Development",
+        "description": "Deep dive into React 18, Next.js 14, Server Components, TypeScript, and modern state management with real SaaS projects.",
+        "price": 8999,
+        "duration": "3 Months",
+        "level": "Intermediate"
+    },
+    {
+        "id": 3,
+        "title": "Python for Data Analysis",
+        "category": "Data Science",
+        "description": "Learn Pandas, NumPy, Matplotlib, and Seaborn. Analyze real datasets, create dashboards, and master exploratory data analysis.",
+        "price": 7499,
+        "duration": "3 Months",
+        "level": "Beginner"
+    },
+    {
+        "id": 4,
+        "title": "Machine Learning with Python",
+        "category": "Data Science",
+        "description": "From linear regression to deep learning. Build ML pipelines, deploy models with scikit-learn, TensorFlow, and Keras.",
+        "price": 14999,
+        "duration": "5 Months",
+        "level": "Intermediate"
+    },
+    {
+        "id": 5,
+        "title": "Flutter Mobile App Development",
+        "category": "Mobile Development",
+        "description": "Build beautiful cross-platform apps for iOS and Android with Flutter and Dart. Publish 3 apps to stores by course end.",
+        "price": 9999,
+        "duration": "4 Months",
+        "level": "Beginner"
+    },
+    {
+        "id": 6,
+        "title": "React Native Mobile Development",
+        "category": "Mobile Development",
+        "description": "Create native mobile apps using JavaScript and React. Covers navigation, APIs, push notifications, and store deployment.",
+        "price": 8499,
+        "duration": "3 Months",
+        "level": "Intermediate"
+    },
+    {
+        "id": 7,
+        "title": "AWS Cloud Practitioner",
+        "category": "Cloud & DevOps",
+        "description": "Prepare for the AWS Cloud Practitioner exam. Learn EC2, S3, Lambda, RDS, VPC, IAM, and cloud architecture.",
+        "price": 6999,
+        "duration": "2 Months",
+        "level": "Beginner"
+    },
+    {
+        "id": 8,
+        "title": "DevOps with Docker & Kubernetes",
+        "category": "Cloud & DevOps",
+        "description": "Master CI/CD pipelines, Docker containerization, Kubernetes orchestration, Jenkins, Terraform, and infrastructure as code.",
+        "price": 11999,
+        "duration": "4 Months",
+        "level": "Intermediate"
+    },
+    {
+        "id": 9,
+        "title": "Advanced SEO & Analytics",
+        "category": "Digital Marketing",
+        "description": "Technical SEO, Google Analytics 4, Search Console, link building strategies, and conversion rate optimization.",
+        "price": 5999,
+        "duration": "2 Months",
+        "level": "Beginner to Intermediate"
+    },
+    {
+        "id": 10,
+        "title": "UI/UX Design with Figma",
+        "category": "Design",
+        "description": "Learn design thinking, wireframing, prototyping, and user research in Figma. Build a portfolio with 8 case studies.",
+        "price": 7999,
+        "duration": "3 Months",
+        "level": "Beginner"
+    },
+    {
+        "id": 11,
+        "title": "Power BI for Business Analytics",
+        "category": "Data Science",
+        "description": "Create interactive dashboards, DAX formulas, data modeling, and connect multiple sources. Prepare for PL-300 certification.",
+        "price": 6499,
+        "duration": "2 Months",
+        "level": "Beginner"
+    },
+    {
+        "id": 12,
+        "title": "MERN Stack Bootcamp",
+        "category": "Web Development",
+        "description": "Intensive bootcamp covering MongoDB, Express.js, React, and Node.js. Build a full e-commerce platform from scratch.",
+        "price": 15999,
+        "duration": "5 Months",
+        "level": "Beginner to Advanced"
+    }
+]
